@@ -1,0 +1,7 @@
+C:\Users\Pichau\Desktop\Rates IF\Programação\Curso\Csharp\Terreno\Terreno\bin\Debug\Terreno.exe.config
+C:\Users\Pichau\Desktop\Rates IF\Programação\Curso\Csharp\Terreno\Terreno\bin\Debug\Terreno.exe
+C:\Users\Pichau\Desktop\Rates IF\Programação\Curso\Csharp\Terreno\Terreno\bin\Debug\Terreno.pdb
+C:\Users\Pichau\Desktop\Rates IF\Programação\Curso\Csharp\Terreno\Terreno\obj\Debug\Retangulo.csproj.AssemblyReference.cache
+C:\Users\Pichau\Desktop\Rates IF\Programação\Curso\Csharp\Terreno\Terreno\obj\Debug\Retangulo.csproj.CoreCompileInputs.cache
+C:\Users\Pichau\Desktop\Rates IF\Programação\Curso\Csharp\Terreno\Terreno\obj\Debug\Terreno.exe
+C:\Users\Pichau\Desktop\Rates IF\Programação\Curso\Csharp\Terreno\Terreno\obj\Debug\Terreno.pdb

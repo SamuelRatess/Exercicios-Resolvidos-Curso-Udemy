@@ -1,0 +1,7 @@
+C:\Users\Pichau\Desktop\Rates IF\Programação\Curso\Csharp\menor_de_tres\menor_de_tres\bin\Debug\menor_de_tres.exe.config
+C:\Users\Pichau\Desktop\Rates IF\Programação\Curso\Csharp\menor_de_tres\menor_de_tres\bin\Debug\menor_de_tres.exe
+C:\Users\Pichau\Desktop\Rates IF\Programação\Curso\Csharp\menor_de_tres\menor_de_tres\bin\Debug\menor_de_tres.pdb
+C:\Users\Pichau\Desktop\Rates IF\Programação\Curso\Csharp\menor_de_tres\menor_de_tres\obj\Debug\menor_de_tres.csproj.AssemblyReference.cache
+C:\Users\Pichau\Desktop\Rates IF\Programação\Curso\Csharp\menor_de_tres\menor_de_tres\obj\Debug\menor_de_tres.csproj.CoreCompileInputs.cache
+C:\Users\Pichau\Desktop\Rates IF\Programação\Curso\Csharp\menor_de_tres\menor_de_tres\obj\Debug\menor_de_tres.exe
+C:\Users\Pichau\Desktop\Rates IF\Programação\Curso\Csharp\menor_de_tres\menor_de_tres\obj\Debug\menor_de_tres.pdb

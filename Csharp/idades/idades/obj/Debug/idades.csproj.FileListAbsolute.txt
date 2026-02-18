@@ -1,0 +1,7 @@
+C:\Users\Pichau\Desktop\Rates IF\Programação\Curso\Csharp\idades\idades\bin\Debug\idades.exe.config
+C:\Users\Pichau\Desktop\Rates IF\Programação\Curso\Csharp\idades\idades\bin\Debug\idades.exe
+C:\Users\Pichau\Desktop\Rates IF\Programação\Curso\Csharp\idades\idades\bin\Debug\idades.pdb
+C:\Users\Pichau\Desktop\Rates IF\Programação\Curso\Csharp\idades\idades\obj\Debug\idades.csproj.AssemblyReference.cache
+C:\Users\Pichau\Desktop\Rates IF\Programação\Curso\Csharp\idades\idades\obj\Debug\idades.csproj.CoreCompileInputs.cache
+C:\Users\Pichau\Desktop\Rates IF\Programação\Curso\Csharp\idades\idades\obj\Debug\idades.exe
+C:\Users\Pichau\Desktop\Rates IF\Programação\Curso\Csharp\idades\idades\obj\Debug\idades.pdb

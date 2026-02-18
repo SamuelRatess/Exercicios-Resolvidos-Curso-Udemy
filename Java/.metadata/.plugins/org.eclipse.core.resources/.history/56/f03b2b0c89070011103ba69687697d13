@@ -1,0 +1,10 @@
+package menor_de_tres;
+
+public class Main {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

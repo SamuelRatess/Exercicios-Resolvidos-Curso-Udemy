@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Pichau\\Desktop\\Rates IF\\Programa\u00E7\u00E3o\\Curso\\Csharp\\menor_de_tres\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9FF767AB-5962-4E64-B9E5-290D2397EED0}|menor_de_tres\\menor_de_tres.csproj|c:\\users\\pichau\\desktop\\rates if\\programa\u00E7\u00E3o\\curso\\csharp\\menor_de_tres\\menor_de_tres\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9FF767AB-5962-4E64-B9E5-290D2397EED0}|menor_de_tres\\menor_de_tres.csproj|solutionrelative:menor_de_tres\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Pichau\\Desktop\\Rates IF\\Programa\u00E7\u00E3o\\Curso\\Csharp\\menor_de_tres\\menor_de_tres\\Program.cs",
+              "RelativeDocumentMoniker": "menor_de_tres\\Program.cs",
+              "ToolTip": "C:\\Users\\Pichau\\Desktop\\Rates IF\\Programa\u00E7\u00E3o\\Curso\\Csharp\\menor_de_tres\\menor_de_tres\\Program.cs",
+              "RelativeToolTip": "menor_de_tres\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T03:01:07.127Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

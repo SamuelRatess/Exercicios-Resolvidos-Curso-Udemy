@@ -1,0 +1,7 @@
+C:\Users\Pichau\Desktop\Rates IF\Programação\Curso\Csharp\crescente\crescente\bin\Debug\crescente.exe.config
+C:\Users\Pichau\Desktop\Rates IF\Programação\Curso\Csharp\crescente\crescente\bin\Debug\crescente.exe
+C:\Users\Pichau\Desktop\Rates IF\Programação\Curso\Csharp\crescente\crescente\bin\Debug\crescente.pdb
+C:\Users\Pichau\Desktop\Rates IF\Programação\Curso\Csharp\crescente\crescente\obj\Debug\crescente.csproj.AssemblyReference.cache
+C:\Users\Pichau\Desktop\Rates IF\Programação\Curso\Csharp\crescente\crescente\obj\Debug\crescente.csproj.CoreCompileInputs.cache
+C:\Users\Pichau\Desktop\Rates IF\Programação\Curso\Csharp\crescente\crescente\obj\Debug\crescente.exe
+C:\Users\Pichau\Desktop\Rates IF\Programação\Curso\Csharp\crescente\crescente\obj\Debug\crescente.pdb

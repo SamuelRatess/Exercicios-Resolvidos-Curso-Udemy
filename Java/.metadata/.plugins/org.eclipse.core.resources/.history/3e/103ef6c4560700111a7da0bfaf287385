@@ -1,0 +1,30 @@
+package retangulo;
+import java.util.Locale;
+import java.util.Scanner;
+import java.lang.Math;
+
+public class Main {
+
+	public static void main(String[] args) {
+		
+		Locale.setDefault(Locale.US);
+		Scanner sc = new Scanner(System.in);
+		
+		double base, altura;
+		
+		System.out.print("Base do retangulo: ");
+		base = sc.nextDouble();
+		System.out.print("Altura do retangulo: ");
+		altura = sc.nextDouble();
+		
+		double area = base * altura;
+		double perimetro = 2 * (altura + base);
+		double diagonal = Math.pow(area, 2.0) + Math.pow(altura, 2.0);
+		
+		
+		System.out.println("AREA = " + String.format("%.4f", area));
+		System.out.println("PERIMETRO = " + String.format("%.4f", perimetro));
+		System.out.println("DIAGONAL = " + String.format("%.4f", Math.sqrt(diagonal)));
+	}
+
+}

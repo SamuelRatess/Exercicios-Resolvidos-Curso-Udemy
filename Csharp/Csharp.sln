@@ -1,0 +1,86 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "crescente", "crescente", "{B3578E06-7F72-ED76-60E7-B4BD19C8463F}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "diagonal_negativos", "diagonal_negativos", "{9CAE47FB-4057-AC58-F672-9DF7D445ECF0}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "idades", "idades", "{8460B6FB-4720-ADE4-B692-922F2A2B741F}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "menor_de_tres", "menor_de_tres", "{82A5913D-57C2-BEC3-1BDC-1CAFE68DD02B}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "soma_impares", "soma_impares", "{6C8CE1D2-EDF4-37F8-3624-FAC698AD8C54}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "soma_vetor", "soma_vetor", "{C8B83FCE-5C50-6A39-064A-DFB0BDEEDBC5}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Terreno", "Terreno", "{541C4AAD-8612-4CB4-1AA8-BF6600001681}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "crescente", "crescente\crescente\crescente.csproj", "{1469CC2F-8FB1-FE96-4423-D76631FDB394}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "diagonal_negativos", "diagonal_negativos\diagonal_negativos\diagonal_negativos.csproj", "{33084FB3-B438-418A-2D43-80B3D1043245}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "idades", "idades\idades\idades.csproj", "{C4CC416F-FB9A-71A4-BCB9-AF968531BC58}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "menor_de_tres", "menor_de_tres\menor_de_tres\menor_de_tres.csproj", "{0ED83039-0819-5172-6B99-3094DF19492A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "soma_impares", "soma_impares\soma_impares\soma_impares.csproj", "{8A87FDAC-287D-1D15-4849-94321AB4C1C0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "soma_vetor", "soma_vetor\soma_vetor\soma_vetor.csproj", "{F6918005-0462-3C06-9BFA-89B9ABAFBC50}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Terreno", "Terreno", "{9F31266D-BF17-87A7-8957-D64DC060D5FC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Retangulo", "Terreno\Terreno\Retangulo.csproj", "{79009C14-7245-AFEB-B6A3-E04DB03E1FBE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1469CC2F-8FB1-FE96-4423-D76631FDB394}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1469CC2F-8FB1-FE96-4423-D76631FDB394}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1469CC2F-8FB1-FE96-4423-D76631FDB394}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1469CC2F-8FB1-FE96-4423-D76631FDB394}.Release|Any CPU.Build.0 = Release|Any CPU
+		{33084FB3-B438-418A-2D43-80B3D1043245}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{33084FB3-B438-418A-2D43-80B3D1043245}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{33084FB3-B438-418A-2D43-80B3D1043245}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{33084FB3-B438-418A-2D43-80B3D1043245}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C4CC416F-FB9A-71A4-BCB9-AF968531BC58}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C4CC416F-FB9A-71A4-BCB9-AF968531BC58}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C4CC416F-FB9A-71A4-BCB9-AF968531BC58}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C4CC416F-FB9A-71A4-BCB9-AF968531BC58}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0ED83039-0819-5172-6B99-3094DF19492A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0ED83039-0819-5172-6B99-3094DF19492A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0ED83039-0819-5172-6B99-3094DF19492A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0ED83039-0819-5172-6B99-3094DF19492A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8A87FDAC-287D-1D15-4849-94321AB4C1C0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8A87FDAC-287D-1D15-4849-94321AB4C1C0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8A87FDAC-287D-1D15-4849-94321AB4C1C0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8A87FDAC-287D-1D15-4849-94321AB4C1C0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F6918005-0462-3C06-9BFA-89B9ABAFBC50}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F6918005-0462-3C06-9BFA-89B9ABAFBC50}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F6918005-0462-3C06-9BFA-89B9ABAFBC50}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F6918005-0462-3C06-9BFA-89B9ABAFBC50}.Release|Any CPU.Build.0 = Release|Any CPU
+		{79009C14-7245-AFEB-B6A3-E04DB03E1FBE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{79009C14-7245-AFEB-B6A3-E04DB03E1FBE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{79009C14-7245-AFEB-B6A3-E04DB03E1FBE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{79009C14-7245-AFEB-B6A3-E04DB03E1FBE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{1469CC2F-8FB1-FE96-4423-D76631FDB394} = {B3578E06-7F72-ED76-60E7-B4BD19C8463F}
+		{33084FB3-B438-418A-2D43-80B3D1043245} = {9CAE47FB-4057-AC58-F672-9DF7D445ECF0}
+		{C4CC416F-FB9A-71A4-BCB9-AF968531BC58} = {8460B6FB-4720-ADE4-B692-922F2A2B741F}
+		{0ED83039-0819-5172-6B99-3094DF19492A} = {82A5913D-57C2-BEC3-1BDC-1CAFE68DD02B}
+		{8A87FDAC-287D-1D15-4849-94321AB4C1C0} = {6C8CE1D2-EDF4-37F8-3624-FAC698AD8C54}
+		{F6918005-0462-3C06-9BFA-89B9ABAFBC50} = {C8B83FCE-5C50-6A39-064A-DFB0BDEEDBC5}
+		{9F31266D-BF17-87A7-8957-D64DC060D5FC} = {541C4AAD-8612-4CB4-1AA8-BF6600001681}
+		{79009C14-7245-AFEB-B6A3-E04DB03E1FBE} = {9F31266D-BF17-87A7-8957-D64DC060D5FC}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {33AE267D-076B-48D2-B448-6B640D07DAB0}
+	EndGlobalSection
+EndGlobal

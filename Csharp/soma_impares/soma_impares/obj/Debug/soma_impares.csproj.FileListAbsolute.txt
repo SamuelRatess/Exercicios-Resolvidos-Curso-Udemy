@@ -1,0 +1,7 @@
+C:\Users\Pichau\Desktop\Rates IF\Programação\Curso\Csharp\soma_impares\soma_impares\bin\Debug\soma_impares.exe.config
+C:\Users\Pichau\Desktop\Rates IF\Programação\Curso\Csharp\soma_impares\soma_impares\bin\Debug\soma_impares.exe
+C:\Users\Pichau\Desktop\Rates IF\Programação\Curso\Csharp\soma_impares\soma_impares\bin\Debug\soma_impares.pdb
+C:\Users\Pichau\Desktop\Rates IF\Programação\Curso\Csharp\soma_impares\soma_impares\obj\Debug\soma_impares.csproj.AssemblyReference.cache
+C:\Users\Pichau\Desktop\Rates IF\Programação\Curso\Csharp\soma_impares\soma_impares\obj\Debug\soma_impares.csproj.CoreCompileInputs.cache
+C:\Users\Pichau\Desktop\Rates IF\Programação\Curso\Csharp\soma_impares\soma_impares\obj\Debug\soma_impares.exe
+C:\Users\Pichau\Desktop\Rates IF\Programação\Curso\Csharp\soma_impares\soma_impares\obj\Debug\soma_impares.pdb
